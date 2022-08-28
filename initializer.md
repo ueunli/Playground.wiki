@@ -3,4 +3,4 @@
 - 생성자
 
 # 연관개념
-↔︎ [deinitializer](https://github.com/ueunli/JevDev/wiki/deinitializer)
+↔︎ [deinitializer](https://github.com/ueunli/JevDev/wiki/deinitializer#deinitializer)
