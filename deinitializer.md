@@ -3,4 +3,4 @@
 - 소멸자
 
 # 연관개념
-↔︎ [deinitializer](https://github.com/ueunli/JevDev/wiki/deinitializer)
+↔︎ [initializer](https://github.com/ueunli/JevDev/wiki/initializer#initializer)
